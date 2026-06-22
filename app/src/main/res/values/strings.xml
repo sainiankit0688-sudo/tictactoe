@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Tic Tac Toe</string>
+    <string name="turn_x">✦ Player X\'s Turn</string>
+    <string name="turn_o">✦ Player O\'s Turn</string>
+    <string name="score_label_x">Player X</string>
+    <string name="score_label_o">Player O</string>
+    <string name="new_game">New Game</string>
+    <string name="draws_label">Draws</string>
+</resources>

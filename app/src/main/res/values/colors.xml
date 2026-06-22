@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Game Colors -->
+    <color name="bg_dark">#0F0C29</color>
+    <color name="bg_mid">#302B63</color>
+    <color name="bg_light">#24243E</color>
+
+    <color name="cell_bg">#1E1B4B</color>
+    <color name="cell_border">#6C63FF</color>
+    <color name="cell_pressed">#2D2A6E</color>
+
+    <color name="x_color">#FF6B6B</color>
+    <color name="o_color">#4ECDC4</color>
+
+    <color name="turn_bg">#6C63FF</color>
+    <color name="status_text">#E0E0E0</color>
+
+    <color name="score_x_bg">#FF6B6B</color>
+    <color name="score_o_bg">#4ECDC4</color>
+    <color name="score_text">#FFFFFF</color>
+
+    <color name="win_cell_bg">#6C63FF</color>
+    <color name="reset_btn_bg">#6C63FF</color>
+
+    <!-- Confetti colors -->
+    <color name="confetti_1">#FF6B6B</color>
+    <color name="confetti_2">#4ECDC4</color>
+    <color name="confetti_3">#FFE66D</color>
+    <color name="confetti_4">#A29BFE</color>
+    <color name="confetti_5">#FD79A8</color>
+    <color name="confetti_6">#55EFC4</color>
+</resources>
